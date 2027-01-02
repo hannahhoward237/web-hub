@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theairoai.com/sitemap.xml

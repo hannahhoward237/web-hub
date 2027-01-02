@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://neopixolyai.com/sitemap.xml
